@@ -4,132 +4,428 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anurag Kartik | Full-Stack Software Engineer</title>
+  <meta name="description" content="Anurag Kartik — Full-Stack Software Engineer building real-time products: GraphQL APIs, Kafka pipelines, fintech charts and live sports data on AWS.">
+  <meta property="og:title" content="Anurag Kartik — Full-Stack Software Engineer">
+  <meta property="og:description" content="Real-time products, end to end. React · GraphQL · Kafka · AWS.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <meta name="theme-color" content="#05070a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070a'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' text-anchor='middle' fill='%2322d3ee'%3EAK%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page-noise" aria-hidden="true"></div>
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-    <a href="#hero" class="nav-logo">AK</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <a href="#top" class="brand" aria-label="Anurag Kartik — home">
+      <span class="brand__mark">AK</span>
+      <span class="brand__status"><i></i> Open to opportunities</span>
+    </a>
+    <nav class="pill-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <span class="pill-nav__glider" aria-hidden="true"></span>
+    </nav>
+    <div class="header__right">
+      <button class="kbd-btn" id="cmdOpen" aria-label="Open command menu"><kbd>⌘</kbd><kbd>K</kbd></button>
+      <a href="#contact" class="btn btn--accent btn--sm magnetic">Let's talk</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>
-  </nav>
+  </header>
 
-  <main>
-    <section class="hero" id="hero">
-      <svg class="hero-code-art" viewBox="0 0 400 320" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-        <path class="code-art__path code-art__path--1" pathLength="1" d="M 120 40 L 40 160 L 120 280" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-        <path class="code-art__path code-art__path--2" pathLength="1" d="M 280 40 L 360 160 L 280 280" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-        <text class="code-art__text" x="200" y="175" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="500" fill="currentColor">&lt;/&gt;</text>
-      </svg>
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
-      <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
-      <div class="container hero-wrap">
-        <div class="hero-grid">
-          <div class="hero-text" id="heroText">
-            <p class="hero-greeting hero-appear" style="--i:0">Hello, I'm</p>
-            <h1 class="hero-name hero-appear" style="--i:1">Anurag Kartik</h1>
-            <p class="hero-title hero-appear" style="--i:2">Full-Stack Software Engineer</p>
-            <p class="hero-tagline hero-appear" style="--i:3">Shipping user-facing features end to end — React UIs, REST/GraphQL APIs, and real-time data products on AWS</p>
-            <div class="hero-cta hero-appear" style="--i:4">
-              <a href="assets/AnuragKartik-Resume.pdf" download="AnuragKartik-Resume.pdf" class="btn btn-primary">Download resume</a>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#work">Work</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+
+      <div class="wrap">
+        <div class="hero__meta reveal-up">
+          <span class="chip"><span class="live-dot"></span> Senior Software Engineer @ Dugout</span>
+          <span class="hero__clock">India · <span id="clock">--:--</span> IST</span>
+        </div>
+
+        <div class="hero__layout">
+          <div class="hero__text">
+            <p class="hero__hello reveal-up">Hi, I'm</p>
+            <h1 class="hero__title">
+              <span class="line"><span class="word">Anurag</span> <span class="word">Kartik</span></span>
+            </h1>
+            <p class="hero__role reveal-up">Full-Stack Software Engineer</p>
+            <p class="hero__lede reveal-up">
+              I build <em>real-time</em> products end to end — sub-second GraphQL APIs, Kafka event pipelines,
+              fintech chart analytics and live sports data on AWS.
+            </p>
+            <div class="hero__actions reveal-up">
+              <a href="#work" class="btn btn--accent magnetic">See my work <span class="btn__arrow">→</span></a>
+              <a href="assets/AnuragKartik-Resume.pdf" download="AnuragKartik-Resume.pdf" class="btn btn--ghost magnetic">Download resume</a>
             </div>
-            <div class="hero-links hero-appear" style="--i:5">
-              <a href="mailto:anuragkartik7@gmail.com" class="btn btn-ghost">Email</a>
-              <a href="https://linkedin.com/in/anurag-kartik" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-              <a href="https://docs.google.com/document/d/e/2PACX-1vQ3XoCgUhMs0K4D2HYpIx7ziSy0ZbVB55oJmbmkD8Yf15AfYT9KWVxnibxrilz8ZQ/pub" target="_blank" rel="noopener" class="btn btn-ghost">View resume</a>
-              <a href="tel:+919120451405" class="btn btn-ghost">+91 9120451405</a>
+            <div class="hero__social reveal-up">
+              <a href="https://linkedin.com/in/anurag-kartik" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a href="mailto:anuragkartik7@gmail.com">Email ↗</a>
+              <a href="tel:+919120451405">+91 91204 51405</a>
             </div>
           </div>
-          <div class="hero-aside" aria-label="Profile photo">
-            <div class="hero-photo-card hero-appear" style="--i:2">
-              <div class="hero-photo-ring" aria-hidden="true"></div>
-              <img src="assets/profile.jpg" alt="Anurag Kartik" class="hero-photo" width="220" height="220" loading="eager" decoding="async" fetchpriority="high">
+
+          <div class="hero__visual reveal-up">
+            <div class="portrait spot">
+              <div class="portrait__glow" aria-hidden="true"></div>
+              <img src="assets/profile.jpg" alt="Anurag Kartik" width="622" height="1024" fetchpriority="high">
+              <div class="portrait__badge portrait__badge--tl"><span class="live-dot"></span> Building @ Dugout</div>
+              <div class="portrait__badge portrait__badge--br"><code>&lt;/&gt;</code> 4+ yrs · Full-stack</div>
             </div>
           </div>
         </div>
-        <div class="compile-dock" id="compileDock">
-          <div class="compile-dock__header">
-            <div class="compile-dock__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-            <span class="compile-dock__title">portfolio</span>
-            <span class="compile-dock__state" id="compileState">idle</span>
-          </div>
-          <div class="compile-dock__body" id="compileOut" role="log" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
-        </div>
+
+        <dl class="stats">
+          <div class="stat"><dt><span data-count="4">0</span>+</dt><dd>Years shipping to production</dd></div>
+          <div class="stat"><dt>&lt;<span data-count="1">0</span>s</dt><dd>GraphQL responses for live cricket data</dd></div>
+          <div class="stat"><dt>+<span data-count="15">0</span>%</dt><dd>Revenue from subscription APIs in one quarter</dd></div>
+          <div class="stat"><dt><span data-count="10">0</span>+</dt><dd>Products shipped across fintech, sports &amp; AI</dd></div>
+        </dl>
       </div>
-      <div class="scroll-hint">
-        <span>Scroll</span>
-        <div class="scroll-line"></div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>React.js</span><b>✦</b><span>Node.js</span><b>✦</b><span>GraphQL</span><b>✦</b><span>Apache Kafka</span><b>✦</b><span>AWS</span><b>✦</b><span>MongoDB</span><b>✦</b><span>Redis</span><b>✦</b><span>Docker</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Next.js</span><b>✦</b><span>Microservices</span><b>✦</b><span>Sentry</span><b>✦</b><span>Grafana</span><b>✦</b>
+          <span>React.js</span><b>✦</b><span>Node.js</span><b>✦</b><span>GraphQL</span><b>✦</b><span>Apache Kafka</span><b>✦</b><span>AWS</span><b>✦</b><span>MongoDB</span><b>✦</b><span>Redis</span><b>✦</b><span>Docker</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Next.js</span><b>✦</b><span>Microservices</span><b>✦</b><span>Sentry</span><b>✦</b><span>Grafana</span><b>✦</b>
+        </div>
       </div>
     </section>
 
-    <section class="section about" id="about">
-      <div class="container">
-        <h2 class="section-title">About</h2>
-        <div class="about-content">
-          <p class="about-text">
-            Full-Stack Software Engineer with <strong>4+ years</strong> shipping user-facing features end to end, from <strong>React.js</strong> UIs to <strong>REST/GraphQL</strong> APIs, services and databases. Built data-heavy real-time products — financial chart analytics, dashboards, and live sports data — on <strong>AWS</strong>, with strong SQL/NoSQL modeling, CI/CD, and production monitoring using <strong>Sentry</strong>, <strong>Grafana</strong> and <strong>Prometheus</strong>. Owns features from design through production; uses AI-assisted development tools.
-          </p>
+    <!-- ============ ABOUT / MANIFESTO ============ -->
+    <section class="section manifesto" id="about">
+      <div class="wrap">
+        <p class="eyebrow"><span>01</span> About</p>
+        <p class="manifesto__text" id="manifesto">
+          I've spent 4+ years turning messy, high-volume, real-time data into products people trust — live cricket data served faster than the major platforms, market charts that never stutter, subscription billing that grew revenue. I own features from the first sketch to the on-call pager, and I care about the millisecond nobody notices until it's gone.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CAPABILITIES (LIVE BENTO) ============ -->
+    <section class="section capabilities" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span>02</span> Capabilities</p>
+          <h2 class="display">Don't read my skills.<br><em>Watch them run.</em></h2>
+          <p class="section-head__sub">Every tile below is a small live simulation of something I build in production.</p>
+        </div>
+
+        <div class="bento">
+          <!-- Kafka -->
+          <article class="tile tile--kafka spot">
+            <header class="tile__head">
+              <span class="tile__tag">Event-driven · Kafka</span>
+              <span class="tile__live"><i></i> streaming</span>
+            </header>
+            <h3 class="tile__title">Live match events, fanned out in real time</h3>
+            <div class="kafka">
+              <div class="kafka__col">
+                <span class="node">score-svc</span>
+                <span class="node">events-svc</span>
+              </div>
+              <div class="kafka__topic">
+                <span class="kafka__label">topic: match.events</span>
+                <div class="lane" data-lane="0"></div>
+                <div class="lane" data-lane="1"></div>
+                <div class="lane" data-lane="2"></div>
+              </div>
+              <div class="kafka__col">
+                <span class="node">scoreboard</span>
+                <span class="node">live-chat</span>
+                <span class="node">push</span>
+              </div>
+            </div>
+            <ol class="feed" id="kafkaFeed" aria-live="off"></ol>
+          </article>
+
+          <!-- GraphQL -->
+          <article class="tile tile--gql spot">
+            <header class="tile__head">
+              <span class="tile__tag">API · GraphQL</span>
+              <span class="tile__metric" id="gqlLatency">— ms</span>
+            </header>
+            <h3 class="tile__title">Sub-second, typed, cached</h3>
+            <div class="gql">
+              <pre class="gql__q" id="gqlQuery"></pre>
+              <pre class="gql__r" id="gqlResp"></pre>
+            </div>
+          </article>
+
+          <!-- Chart -->
+          <article class="tile tile--chart spot">
+            <header class="tile__head">
+              <span class="tile__tag">Fintech · Charts</span>
+              <span class="tile__metric"><span id="tickerPrice">—</span> <span id="tickerChg" class="up">—</span></span>
+            </header>
+            <h3 class="tile__title">Market data that never stutters</h3>
+            <canvas id="candles" class="candles" aria-label="Animated candlestick chart simulation" role="img"></canvas>
+          </article>
+
+          <!-- CI/CD -->
+          <article class="tile tile--ci spot">
+            <header class="tile__head">
+              <span class="tile__tag">DevOps · CI/CD</span>
+              <span class="tile__metric" id="ciRun">run #—</span>
+            </header>
+            <h3 class="tile__title">Ship on green</h3>
+            <ol class="pipeline" id="pipeline">
+              <li>lint</li><li>test</li><li>build</li><li>docker push · ECR</li><li>deploy · EC2</li><li>purge · Cloudflare</li>
+            </ol>
+          </article>
+
+          <!-- Observability -->
+          <article class="tile tile--obs spot">
+            <header class="tile__head">
+              <span class="tile__tag">Reliability · Observability</span>
+              <span class="tile__metric">p95 <span id="p95">—</span>ms</span>
+            </header>
+            <h3 class="tile__title">Sentry · Grafana · Prometheus · on-call</h3>
+            <svg class="spark" id="spark" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="sparkFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+              <path id="sparkArea" fill="url(#sparkFill)"/>
+              <path id="sparkLine" fill="none" stroke="#22d3ee" stroke-width="1.6"/>
+            </svg>
+          </article>
+
+          <!-- Data -->
+          <article class="tile tile--data spot">
+            <header class="tile__head">
+              <span class="tile__tag">Data · Mongo · Redis · SQL</span>
+              <span class="tile__metric">hit rate <span id="hitRate">—</span>%</span>
+            </header>
+            <h3 class="tile__title">Cache first, query smart</h3>
+            <ol class="cache-log" id="cacheLog"></ol>
+          </article>
+
+          <!-- Video -->
+          <article class="tile tile--hls spot">
+            <header class="tile__head">
+              <span class="tile__tag">Media · HLS</span>
+              <span class="tile__metric">MediaConvert</span>
+            </header>
+            <h3 class="tile__title">Reels → M3U8, adaptive bitrate</h3>
+            <div class="hls">
+              <div class="hls__row"><span>1080p</span><i style="--d:0s"></i></div>
+              <div class="hls__row"><span>720p</span><i style="--d:.35s"></i></div>
+              <div class="hls__row"><span>480p</span><i style="--d:.7s"></i></div>
+              <div class="hls__row"><span>360p</span><i style="--d:1.05s"></i></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Full stack list -->
+        <div class="stack" id="stack">
+          <div class="stack__filters" role="tablist" aria-label="Filter skills">
+            <button class="is-active" data-filter="all">All</button>
+            <button data-filter="lang">Languages &amp; Frameworks</button>
+            <button data-filter="backend">Backend &amp; Architecture</button>
+            <button data-filter="data">Databases &amp; Data</button>
+            <button data-filter="cloud">Cloud &amp; DevOps</button>
+            <button data-filter="ops">Monitoring</button>
+            <button data-filter="domain">Domain</button>
+          </div>
+          <ul class="stack__list">
+            <li data-cat="lang">Node.js</li><li data-cat="lang">Python</li><li data-cat="lang">JavaScript</li><li data-cat="lang">TypeScript</li><li data-cat="lang">Java</li><li data-cat="lang">Spring Boot</li><li data-cat="lang">React.js</li><li data-cat="lang">Next.js</li><li data-cat="lang">React Native</li><li data-cat="lang">Meteor.js</li><li data-cat="lang">C++</li><li data-cat="lang">SQL</li>
+            <li data-cat="backend">Microservices</li><li data-cat="backend">Distributed Systems</li><li data-cat="backend">REST APIs</li><li data-cat="backend">GraphQL</li><li data-cat="backend">Apache Kafka</li><li data-cat="backend">Agenda.js</li><li data-cat="backend">Redis</li>
+            <li data-cat="data">MongoDB</li><li data-cat="data">Data Warehouse</li><li data-cat="data">Data Lake</li><li data-cat="data">Firebase</li><li data-cat="data">AWS Aurora</li><li data-cat="data">DocumentDB</li><li data-cat="data">RDS</li>
+            <li data-cat="cloud">Docker</li><li data-cat="cloud">Docker Compose</li><li data-cat="cloud">CI/CD</li><li data-cat="cloud">AWS EC2</li><li data-cat="cloud">S3</li><li data-cat="cloud">MediaConvert</li><li data-cat="cloud">ECR</li><li data-cat="cloud">SQS</li><li data-cat="cloud">Cloudflare</li><li data-cat="cloud">Git</li>
+            <li data-cat="ops">Sentry</li><li data-cat="ops">Grafana</li><li data-cat="ops">Prometheus</li><li data-cat="ops">Apache</li>
+            <li data-cat="domain">Fintech Systems</li><li data-cat="domain">Trading Platforms</li><li data-cat="domain">Real-Time Data</li><li data-cat="domain">Payment Systems</li><li data-cat="domain">Event-Driven Architecture</li><li data-cat="domain">AI Agents</li>
+          </ul>
         </div>
       </div>
     </section>
 
+    <!-- ============ WORK ============ -->
+    <section class="section work" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span>03</span> Selected work</p>
+          <h2 class="display">Things I've <em>built &amp; shipped</em></h2>
+        </div>
+
+        <!-- Featured -->
+        <div class="featured">
+          <article class="feature spot">
+            <div class="feature__media"><img src="assets/Projects/dugout.png" alt="Dugout — live cricket and fan experience" width="2940" height="1912" loading="lazy" decoding="async"></div>
+            <div class="feature__body">
+              <span class="feature__kicker">Sports · Real-time · 2025 →</span>
+              <h3>Dugout</h3>
+              <p>Live cricket product. GraphQL APIs with sub-second responses, Kafka pipelines for scores and match events, real-time chat on key moments, and M3U8 reel playback via AWS MediaConvert.</p>
+              <ul class="tags"><li>GraphQL</li><li>Kafka</li><li>MediaConvert</li><li>MongoDB</li><li>Redis</li></ul>
+            </div>
+          </article>
+          <article class="feature spot">
+            <div class="feature__media"><img src="assets/Projects/quasar-markets.png" alt="Quasar Markets — real-time financial market data" width="2940" height="1912" loading="lazy" decoding="async"></div>
+            <div class="feature__body">
+              <span class="feature__kicker">Fintech · Data platform · 2022–25</span>
+              <h3>Quasar Markets</h3>
+              <p>Real-time market data, trading insights and chart analytics. Microservices and data pipelines on Node.js, Kafka, MongoDB, SQL and Redis; subscription billing that lifted revenue 15% in a quarter.</p>
+              <ul class="tags"><li>Node.js</li><li>Kafka</li><li>Agenda.js</li><li>Data Lake</li><li>AWS</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Index list -->
+        <ol class="index" id="projectIndex">
+          <li class="index__row" data-img="">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">03</span><span class="index__name">Day Trader Desk</span><span class="index__cat">AI · Trading</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <p>AI-assisted paper trading desk on real market data. Chart scanner on 5-minute candles (opening-range breakouts, flags, RSI bounces), news impact tagging, live P&amp;L with stop/target alerts, SEC EDGAR earnings analyst, a PASS/BLOCK risk manager, and a Time Machine that replays 10,000 sessions to estimate a setup's odds before entry.</p>
+              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">04</span><span class="index__name">Zoco AI</span><span class="index__cat">AI · Voice agents</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <p>Self-hosted voice calling agent platform. Inbound/outbound AI agents with persona, greeting and success criteria; JSON transcripts with recordings; outcome-driven recall queues; and a dashboard for live calls, success rate and due recalls.</p>
+              <ul class="tags"><li>Node.js</li><li>OpenAI</li><li>Web Speech</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">05</span><span class="index__name">AI Public Grievance</span><span class="index__cat">AI · Civic tech</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <p>Citizen-facing platform for reporting public-sector issues. An AI assistant talks with the citizen about their specific problem and responds with relevant guidance.</p>
+              <ul class="tags"><li>Next.js</li><li>TypeScript</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="assets/Projects/skill-aura.png">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">06</span><span class="index__name">Skill Aura</span><span class="index__cat">EdTech · Payments</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <img class="index__thumb" src="assets/Projects/skill-aura.png" alt="Skill Aura screenshot" loading="lazy" decoding="async">
+              <p>Educational platform for selling online courses — secure payment processing, scalable backend APIs, MongoDB, and Dockerized deployment.</p>
+              <ul class="tags"><li>React.js</li><li>Node.js</li><li>MongoDB</li><li>Docker</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="assets/Projects/1800-got-junk.png">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">07</span><span class="index__name">1-800-GOT-JUNK</span><span class="index__cat">Analytics · Messaging</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <img class="index__thumb" src="assets/Projects/1800-got-junk.png" alt="1-800-GOT-JUNK screenshot" loading="lazy" decoding="async">
+              <p>Analytics dashboards for support metrics and customer engagement, plus Twilio chat for phone messaging with monitoring and logging across services.</p>
+              <ul class="tags"><li>Meteor.js</li><li>Twilio</li><li>Analytics</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">08</span><span class="index__name">Instimatch</span><span class="index__cat">Fintech · Lending</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <p>Admin cockpit for lending/borrowing operations with trading restrictions and smart matching, on microservice backends with MongoDB, SQL and Redis for transactional financial data.</p>
+              <ul class="tags"><li>Microservices</li><li>MongoDB</li><li>SQL</li><li>Redis</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="assets/Projects/modern-packagers.png">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">09</span><span class="index__name">Modern Packagers</span><span class="index__cat">B2B · Commerce</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <img class="index__thumb" src="assets/Projects/modern-packagers.png" alt="Modern Packagers screenshot" loading="lazy" decoding="async">
+              <p>B2B packaging platform — optimized backend services, MongoDB, and a scalable microservices-based architecture.</p>
+              <ul class="tags"><li>React.js</li><li>Node.js</li><li>MongoDB</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="assets/Projects/click-okart.png">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">10</span><span class="index__name">ClickOkart</span><span class="index__cat">E-commerce</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <img class="index__thumb" src="assets/Projects/click-okart.png" alt="ClickOkart screenshot" loading="lazy" decoding="async">
+              <p>E-commerce platform with secure checkout, product filtering, scalable backend APIs, MongoDB and SQL support, and Docker-based deployment workflows.</p>
+              <ul class="tags"><li>React.js</li><li>Node.js</li><li>MongoDB</li><li>SQL</li><li>Docker</li></ul>
+            </div></div>
+          </li>
+          <li class="index__row" data-img="">
+            <button class="index__head" aria-expanded="false">
+              <span class="index__n">11</span><span class="index__name">Arcade Mini Games</span><span class="index__cat">Games · Unity</span><span class="index__plus" aria-hidden="true"></span>
+            </button>
+            <div class="index__body"><div>
+              <p>Multiple arcade-style mini games in Unity and C++, focused on gameplay mechanics, optimization and physics systems.</p>
+              <ul class="tags"><li>Unity</li><li>C++</li></ul>
+            </div></div>
+          </li>
+        </ol>
+        <div class="hover-preview" id="hoverPreview" aria-hidden="true"><img alt=""></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
     <section class="section experience" id="experience">
-      <div class="container">
-        <h2 class="section-title">Experience</h2>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">Aug 2025 – Present</span>
-              <h3>Senior Software Engineer</h3>
-              <p class="timeline-company">Dugout (Product-Based Company)</p>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span>04</span> Experience</p>
+          <h2 class="display">Where I've <em>done the work</em></h2>
+        </div>
+
+        <div class="jobs">
+          <article class="job">
+            <div class="job__side">
+              <span class="job__date">Aug 2025 — Present</span>
+              <span class="job__now"><span class="live-dot"></span> Current</span>
+            </div>
+            <div class="job__main">
+              <h3>Senior Software Engineer <span>· Dugout</span></h3>
               <ul>
-                <li>Implemented GraphQL APIs with sub-second responses for live cricket data, outperforming major platforms.</li>
-                <li>Designed Kafka pipelines for live scores and match events, powering real-time chat for key moments.</li>
+                <li>Implemented GraphQL APIs with <mark>sub-second responses</mark> for live cricket data, outperforming major platforms.</li>
+                <li>Designed <mark>Kafka pipelines</mark> for live scores and match events, powering real-time chat for key moments.</li>
                 <li>Optimized reel playback via M3U8 (HLS) transcoding with AWS MediaConvert.</li>
-                <li>Owned production reliability with Sentry; debugged production issues (on-call).</li>
-                <li>Managed Docker/Compose deployments, CI/CD and Cloudflare; used MongoDB, Redis and SQL.</li>
+                <li>Owned production reliability with Sentry; on-call for production issues.</li>
+                <li>Managed Docker/Compose deployments, CI/CD and Cloudflare; MongoDB, Redis and SQL.</li>
               </ul>
             </div>
           </article>
 
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">Sep 2022 – Jul 2025</span>
-              <h3>Software Engineer</h3>
-              <p class="timeline-company">Webmob Software Solutions</p>
-              <div class="timeline-sub">
-                <h4>Quasar Markets (Financial Insight Platform)</h4>
+          <article class="job">
+            <div class="job__side">
+              <span class="job__date">Sep 2022 — Jul 2025</span>
+            </div>
+            <div class="job__main">
+              <h3>Software Engineer <span>· Webmob Software Solutions</span></h3>
+              <div class="job__project">
+                <h4>Quasar Markets — Financial insight platform</h4>
                 <ul>
                   <li>Built a fintech platform for real-time market data, trading insights and interactive chart analytics.</li>
                   <li>Designed REST APIs and microservices (Node.js, MongoDB, SQL, Redis, Kafka) for high-volume data.</li>
-                  <li>Implemented subscription/recurring-payment APIs, increasing revenue by 15% in Q1.</li>
+                  <li>Implemented subscription/recurring-payment APIs, <mark>increasing revenue by 15% in Q1</mark>.</li>
                   <li>Built Agenda.js ingestion/scheduler pipelines for billing and financial workflows.</li>
-                  <li>Optimized financial datasets and query paths; contributed to Data Warehouse / Data Lake design.</li>
+                  <li>Optimized datasets and query paths; contributed to Data Warehouse / Data Lake design.</li>
                   <li>Reduced third-party API reliance via internal aggregation pipelines; deployed on AWS (EC2, ECR, S3).</li>
                 </ul>
-                <h4>Instimatch (Lending &amp; Borrowing Platform)</h4>
+              </div>
+              <div class="job__project">
+                <h4>Instimatch — Lending &amp; borrowing</h4>
                 <ul>
-                  <li>Developed admin cockpit for lending/borrowing ops with trading restrictions and smart matching.</li>
-                  <li>Designed microservices backends with MongoDB, SQL and Redis for transactional financial data.</li>
+                  <li>Developed an admin cockpit for lending/borrowing ops with trading restrictions and smart matching.</li>
+                  <li>Designed microservice backends with MongoDB, SQL and Redis for transactional financial data.</li>
                 </ul>
+              </div>
+              <div class="job__project">
                 <h4>1-800-GOT-JUNK</h4>
                 <ul>
                   <li>Built analytics dashboards for support metrics and customer engagement, plus backend services.</li>
@@ -139,14 +435,14 @@
             </div>
           </article>
 
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">Jan 2022 – Jul 2022</span>
-              <h3>Software Development Engineer Intern</h3>
-              <p class="timeline-company">Wipro</p>
+          <article class="job">
+            <div class="job__side">
+              <span class="job__date">Jan 2022 — Jul 2022</span>
+            </div>
+            <div class="job__main">
+              <h3>SDE Intern <span>· Wipro</span></h3>
               <ul>
-                <li>Developed backend services and APIs for an event ticket booking platform (450+ users), including SQL optimization.</li>
+                <li>Developed backend services and APIs for an event ticket booking platform (<mark>450+ users</mark>), including SQL optimization.</li>
               </ul>
             </div>
           </article>
@@ -154,273 +450,107 @@
       </div>
     </section>
 
-    <section class="section skills" id="skills">
-      <div class="container">
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h4>Languages &amp; Frameworks</h4>
-            <div class="skill-tags">
-              <span>Node.js</span><span>Python</span><span>JavaScript</span><span>Java</span><span>Spring Boot</span><span>React.js</span><span>React Native</span><span>Meteor.js</span><span>C++</span><span>SQL</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h4>Backend &amp; Architecture</h4>
-            <div class="skill-tags">
-              <span>Microservices</span><span>Distributed Systems</span><span>REST APIs</span><span>GraphQL</span><span>Apache Kafka</span><span>Agenda.js</span><span>Redis</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h4>Databases &amp; Data Engineering</h4>
-            <div class="skill-tags">
-              <span>MongoDB</span><span>SQL</span><span>Data Warehouse</span><span>Data Lake</span><span>Firebase</span><span>AWS Aurora</span><span>DocumentDB</span><span>RDS</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h4>Cloud &amp; DevOps</h4>
-            <div class="skill-tags">
-              <span>Docker</span><span>Docker Compose</span><span>CI/CD</span><span>AWS EC2</span><span>S3</span><span>MediaConvert</span><span>ECR</span><span>SQS</span><span>Cloudflare</span><span>Git</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h4>Monitoring &amp; Tools</h4>
-            <div class="skill-tags">
-              <span>Sentry</span><span>Grafana</span><span>Prometheus</span><span>Apache</span><span>Git</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h4>Domain Expertise</h4>
-            <div class="skill-tags">
-              <span>Fintech Systems</span><span>Trading Platforms</span><span>Real-Time Data Processing</span><span>Payment Systems</span><span>Event-Driven Architecture</span>
-            </div>
-          </div>
+    <!-- ============ BEYOND CODE ============ -->
+    <section class="section beyond">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span>05</span> Beyond the code</p>
+          <h2 class="display">Lens, pitch &amp; <em>people</em></h2>
         </div>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
-      <div class="container">
-        <h2 class="section-title">Projects</h2>
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__image">
-                <img src="assets/Projects/quasar-markets.png" alt="Quasar Markets: real-time financial market data" width="640" height="360" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>Quasar Markets</h3>
-              <p>Real-time fintech platform for market data, chart analytics and trading insights. Microservices and data pipelines with Node.js, Kafka, MongoDB, SQL, Redis and Docker; subscription billing via Agenda.js and Data Warehouse / Data Lake optimization.</p>
-              <div class="project-stack"><span>Node.js</span><span>Kafka</span><span>MongoDB</span><span>Redis</span><span>Docker</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__image">
-                <img src="assets/Projects/dugout.png" alt="Dugout: live cricket and fan experience" width="640" height="360" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>Dugout</h3>
-              <p>Live cricket product: GraphQL APIs for sub-second data, Kafka pipelines for scores and match events, real-time chat for key moments, and M3U8 reel playback via AWS MediaConvert.</p>
-              <div class="project-stack"><span>GraphQL</span><span>Kafka</span><span>AWS MediaConvert</span><span>MongoDB</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__placeholder" aria-hidden="true">
-                <span class="project-card__placeholder-mark">DTD</span>
-                <span class="project-card__placeholder-label">Next.js · TypeScript</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>Day Trader Desk</h3>
-              <p>AI-assisted paper trading desk on real market data. Chart scanner on 5-minute candles, news impact tagging, live P&amp;L with stop/target alerts, SEC EDGAR earnings analyst, risk manager (PASS/BLOCK), and a Time Machine that replays 10,000 sessions to estimate setup odds.</p>
-              <div class="project-stack"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__placeholder" aria-hidden="true">
-                <span class="project-card__placeholder-mark">ZA</span>
-                <span class="project-card__placeholder-label">Node.js · OpenAI</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>Zoco AI</h3>
-              <p>Self-hosted voice calling agent platform. Create inbound/outbound AI agents with persona, greeting and success criteria; JSON transcripts with recordings; outcome-driven recall queues; dashboard for live calls, success rate and due recalls.</p>
-              <div class="project-stack"><span>Node.js</span><span>OpenAI</span><span>Web Speech</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__placeholder" aria-hidden="true">
-                <span class="project-card__placeholder-mark">GP</span>
-                <span class="project-card__placeholder-label">Next.js · TypeScript</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>AI Public Grievance Platform</h3>
-              <p>Citizen-facing platform for reporting public-sector issues. An AI assistant talks with the citizen about their specific problem and responds with relevant guidance.</p>
-              <div class="project-stack"><span>Next.js</span><span>TypeScript</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__image">
-                <img src="assets/Projects/skill-aura.png" alt="Skill Aura: educational course platform" width="640" height="360" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>Skill Aura</h3>
-              <p>Educational platform for selling online courses with React.js and Node.js — secure payment processing, scalable backend APIs, MongoDB, and Dockerized deployment.</p>
-              <div class="project-stack"><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Docker</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__image">
-                <img src="assets/Projects/modern-packagers.png" alt="Modern Packagers: B2B packaging commerce" width="640" height="360" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>Modern Packagers</h3>
-              <p>B2B packaging platform with React.js and Node.js — optimized backend services, MongoDB, and a scalable microservices-based architecture.</p>
-              <div class="project-stack"><span>React.js</span><span>Node.js</span><span>MongoDB</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__image">
-                <img src="assets/Projects/click-okart.png" alt="ClickOkart: e-commerce platform" width="640" height="360" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>ClickOkart</h3>
-              <p>E-commerce platform with secure checkout, product filtering, scalable backend APIs, MongoDB and SQL support, and Docker-based deployment workflows.</p>
-              <div class="project-stack"><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>SQL</span><span>Docker</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__image">
-                <img src="assets/Projects/1800-got-junk.png" alt="1-800-GOT-JUNK: customer and support" width="640" height="360" loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>1-800-GOT-JUNK</h3>
-              <p>Analytics dashboards for support metrics and customer engagement, plus Twilio chat for phone messaging with monitoring and logging across services.</p>
-              <div class="project-stack"><span>Meteor.js</span><span>Twilio</span><span>Analytics</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__visual">
-              <div class="project-card__gloss" aria-hidden="true"></div>
-              <div class="project-card__placeholder" aria-hidden="true">
-                <span class="project-card__placeholder-mark">GD</span>
-                <span class="project-card__placeholder-label">Unity · C++</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <h3>Game Development</h3>
-              <p>Multiple arcade-style mini games in Unity and C++, focused on gameplay mechanics, optimization, physics systems, and adaptable software engineering practices.</p>
-              <div class="project-stack"><span>Unity</span><span>C++</span></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section education" id="education">
-      <div class="container">
-        <h2 class="section-title">Education</h2>
-        <div class="education-list">
-          <div class="edu-item">
-            <span class="edu-degree">B.E. CSE</span>
-            <span class="edu-date">2018 – 2022</span>
-            <p class="edu-school">Chandigarh College of Engineering and Technology, Panjab University</p>
+        <div class="beyond__grid">
+          <div class="beyond__card spot">
+            <span class="beyond__icon">🎬</span>
+            <h3>Film &amp; Photography</h3>
+            <ul>
+              <li><strong>1st place</strong> — 24-hour nationwide movie-making competition</li>
+              <li>Top 10 — Film Making Competition</li>
+              <li>Head of Achintyam, official photography club of Chandigarh</li>
+              <li>Photography team, TEDx Chandigarh</li>
+              <li>Photography &amp; Hospitality Committee, Apratim 2018 &amp; 2019</li>
+            </ul>
           </div>
-          <div class="edu-item">
-            <span class="edu-degree">Intermediate</span>
-            <span class="edu-date">2016 – 2017</span>
-            <p class="edu-school">Maharana Pratap Education Center, Kalyanpur, Kanpur, UP</p>
+          <div class="beyond__card spot">
+            <span class="beyond__icon">⚽</span>
+            <h3>Leadership &amp; Sport</h3>
+            <ul>
+              <li>Sports Captain in college</li>
+              <li>College Football Team</li>
+              <li>Led the team in a college hackathon</li>
+              <li>Coordinator, NSS Unit of CCET</li>
+            </ul>
           </div>
-          <div class="edu-item">
-            <span class="edu-degree">Matriculation</span>
-            <span class="edu-date">2014 – 2015</span>
-            <p class="edu-school">Maharana Pratap Education Center, Kalyanpur, Kanpur, UP</p>
+          <div class="beyond__card spot">
+            <span class="beyond__icon">🎓</span>
+            <h3>Education</h3>
+            <ul class="edu">
+              <li><strong>B.E. Computer Science</strong><span>CCET, Panjab University · 2018–2022</span></li>
+              <li><strong>Intermediate</strong><span>Maharana Pratap Education Center, Kanpur · 2017</span></li>
+              <li><strong>Matriculation</strong><span>Maharana Pratap Education Center, Kanpur · 2015</span></li>
+            </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section achievements" id="achievements">
-      <div class="container">
-        <h2 class="section-title">Achievements &amp; Leadership</h2>
-        <ul class="achievements-list">
-          <li>Member of the Photography Team at TEDx Chandigarh</li>
-          <li>Led the team in a college hackathon</li>
-          <li>Head of Achintyam (Official Photography Club of Chandigarh)</li>
-          <li>Selected in the Top 10 in a Film Making Competition</li>
-          <li>Awarded 1st in 24 hours nationwide movie making competition</li>
-          <li>Part of the College Football Team</li>
-          <li>Member of the Photography and Hospitality Committee in Apratim 2018 and 2019</li>
-          <li>Sports Captain in College</li>
-          <li>Coordinator of NSS Unit of CCET</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div class="container">
-        <h2 class="section-title">Get in Touch</h2>
-        <div class="contact-links">
-          <a href="mailto:anuragkartik7@gmail.com" class="contact-item">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">anuragkartik7@gmail.com</span>
-          </a>
-          <a href="tel:+919120451405" class="contact-item">
-            <span class="contact-label">Phone</span>
-            <span class="contact-value">+91 9120451405</span>
-          </a>
-          <a href="https://linkedin.com/in/anurag-kartik" target="_blank" rel="noopener" class="contact-item">
-            <span class="contact-label">LinkedIn</span>
-            <span class="contact-value">linkedin.com/in/anurag-kartik</span>
-          </a>
-          <a href="assets/AnuragKartik-Resume.pdf" download="AnuragKartik-Resume.pdf" class="contact-item">
-            <span class="contact-label">Download resume (PDF)</span>
-            <span class="contact-value">AnuragKartik-Resume.pdf</span>
-          </a>
-          <a href="https://docs.google.com/document/d/e/2PACX-1vQ3XoCgUhMs0K4D2HYpIx7ziSy0ZbVB55oJmbmkD8Yf15AfYT9KWVxnibxrilz8ZQ/pub" target="_blank" rel="noopener" class="contact-item">
-            <span class="contact-label">View resume online</span>
-            <span class="contact-value">Google Doc</span>
-          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>© <span id="year"></span> Anurag Kartik</p>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <p class="eyebrow"><span>06</span> Contact</p>
+      <h2 class="footer__cta">Have something <em>real-time</em><br>that needs to feel instant?</h2>
+
+      <div class="footer__actions">
+        <button class="email-copy magnetic" id="emailCopy" data-email="anuragkartik7@gmail.com">
+          <span class="email-copy__text">anuragkartik7@gmail.com</span>
+          <span class="email-copy__hint" id="emailHint">Click to copy</span>
+        </button>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h4>Reach</h4>
+          <a href="mailto:anuragkartik7@gmail.com">Email ↗</a>
+          <a href="tel:+919120451405">+91 91204 51405</a>
+          <a href="https://linkedin.com/in/anurag-kartik" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <div>
+          <h4>Resume</h4>
+          <a href="assets/AnuragKartik-Resume.pdf" download="AnuragKartik-Resume.pdf">Download PDF ↓</a>
+          <a href="https://docs.google.com/document/d/e/2PACX-1vQ3XoCgUhMs0K4D2HYpIx7ziSy0ZbVB55oJmbmkD8Yf15AfYT9KWVxnibxrilz8ZQ/pub" target="_blank" rel="noopener">View online ↗</a>
+        </div>
+        <div>
+          <h4>Sitemap</h4>
+          <a href="#work">Work</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#experience">Experience</a>
+        </div>
+        <div>
+          <h4>Local time</h4>
+          <p class="footer__time"><span id="clock2">--:--</span> IST</p>
+          <p class="footer__muted">Usually replies within a day</p>
+        </div>
+      </div>
+
+      <div class="footer__bar">
+        <span>© <span id="year"></span> Anurag Kartik</span>
+        <span class="footer__muted">Hand-coded. No frameworks. Press <kbd>⌘</kbd><kbd>K</kbd></span>
+        <a href="#top" class="to-top">Back to top ↑</a>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true">ANURAG KARTIK</div>
   </footer>
+
+  <!-- ============ COMMAND PALETTE ============ -->
+  <div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Command menu" hidden>
+    <div class="cmdk__backdrop" data-close></div>
+    <div class="cmdk__panel">
+      <input class="cmdk__input" id="cmdkInput" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false">
+      <ul class="cmdk__list" id="cmdkList" role="listbox"></ul>
+      <div class="cmdk__foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
